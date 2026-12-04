@@ -289,7 +289,7 @@ lxml==6.1.3
     #   lxml-html-clean
     #   moneta-backend
     #   pyquery
-lxml-html-clean==0.4.6
+lxml-html-clean==0.4.7
     # via moneta-backend
 markupsafe==3.0.3
     # via
